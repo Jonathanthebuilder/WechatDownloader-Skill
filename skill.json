@@ -1,0 +1,28 @@
+{
+  "name": "wechat-downloader",
+  "version": "1.0.0",
+  "description": "下载微信公众号文章到本地，保留完整排版和样式",
+  "author": "Jonathan",
+  "license": "MIT",
+  "keywords": [
+    "wechat",
+    "downloader",
+    "mp.weixin.qq.com",
+    "article",
+    "html"
+  ],
+  "requirements": [
+    "requests"
+  ],
+  "platform": "Claude Code",
+  "usage": {
+    "triggers": [
+      "微信文章链接",
+      "mp.weixin.qq.com",
+      "公众号文章"
+    ],
+    "commands": [
+      "download wechat article"
+    ]
+  }
+}
